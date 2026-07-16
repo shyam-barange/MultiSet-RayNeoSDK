@@ -245,7 +245,3 @@ To pull an object's mesh into the Editor, use the **ObjectMeshDownloader** compo
 2. `File → Build Settings → Android → Build`.
 
 ---
-
-## License
-
-The MultiSet SDK source under `Assets/Multiset/MultiSetSDK/` is covered by the **MultiSet License** and carries a redistribution notice — treat it as read-only. See [www.multiset.ai](https://www.multiset.ai) for license details.
